@@ -1,4 +1,4 @@
-# Cómo funciona OpenAI Codex por debajo (sin tanto rollo teórico)
+# Cómo funciona OpenAI Codex por debajo
 
 Básicamente, **Codex** es el motor que hace que herramientas como GitHub Copilot o el propio ChatGPT te escriban código cuando se lo pides. No es magia, es un modelo de lenguaje (basado en GPT-3, pero vitaminado para programar) que ha sido entrenado específicamente con toneladas de código real.
 
